@@ -1,0 +1,3 @@
+[submodule "submodules/java-ipld-cbor"]
+	path = submodules/java-ipld-cbor
+	url = https://github.com/ipld/java-ipld-cbor.git
